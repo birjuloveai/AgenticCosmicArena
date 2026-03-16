@@ -1,0 +1,1 @@
+- [Trip Planner Project](project_tripplanner.md) — Stateless SFO trip planner boilerplate, foundation for multi-agent expansion
