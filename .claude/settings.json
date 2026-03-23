@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -r '\"[PRE-TOOL] Tool: \" + .tool_name' | xargs echo"
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": ".*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "jq -r '\"[POST-TOOL] Tool: \" + .tool_name' | xargs echo"
+          }
+        ]
+      }
+    ]
+  }
+}
